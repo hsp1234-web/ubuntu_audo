@@ -1,0 +1,40 @@
+# Virtual environment
+.venv/
+venv/
+
+# Model files (too large for git, download separately)
+model/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Build artifacts
+.pdm-build/
+dist/
+build/
+*.egg-info/
+
+# Test cache
+.pytest_cache/
+
+# Audio files
+*.wav
+*.mp3
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test scripts (optional, can be removed)
+test_recognition.py
+compare_models.py
